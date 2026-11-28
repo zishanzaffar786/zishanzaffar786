@@ -1,41 +1,40 @@
 
-# Hi, I am Zishan Zaffar! 👋
+# Hi, I'm Zishan Zaffar 👋
 
-## About Me
+🎓 B.Tech Computer Science Engineering Student  
+🏫 K.R. Mangalam University  
+📍 Gurugram, Haryana, India
 
-- B.Tech Computer Science Engineering student at K.R. Mangalam University.
-- Expected Graduation: 2030
-- Currently learning Python, JavaScript, HTML, CSS, and Git/GitHub.
-- Interested in Full-Stack Development and building practical projects.
-- Always interested in learning new technologies and improving my coding skills.
+I'm a Computer Science student interested in software development, programming, and web technologies. I'm continuously learning and building projects to improve my technical skills.
 
-## Technical Skills
+## 🚀 Skills & Technologies
 
-| Category | Technologies |
-|---|---|
-| Languages | Python, JavaScript |
-| Web Development | HTML, CSS |
-| Tools | Git, GitHub, VS Code, Postman |
-| Concepts | REST APIs, JSON, Problem Solving |
+- **Programming:** Python
+- **Web Development:** HTML, CSS, JavaScript (Learning)
+- **Tools:** Git, GitHub, VS Code, PowerShell
+- **Other:** REST APIs, JSON, jq
 
-## Featured Projects
+## 📂 Featured Projects
 
-### Personal Profile Website
-A personal website created using HTML and CSS to showcase profile information.
+### Developer Portfolio
+A portfolio project demonstrating Git, GitHub, API integration, and technical documentation.
 
-### CSE103 Lab Projects
-Practice exercises involving Python, Git/GitHub workflows, APIs, and documentation.
+🔗 [View Developer Portfolio](https://github.com/zishanzaffar786/Developer-Portfolio)
 
-## Currently Working On
+## 🎯 Current Goals
 
-- Improving Python programming skills.
-- Learning JavaScript.
-- Practising Git and GitHub.
-- Building web development projects.
+- Improve Python programming skills
+- Learn Data Structures and Algorithms
+- Develop frontend web development skills
+- Build practical software projects
+- Learn more about APIs and backend development
 
-## Connect With Me
+## 📫 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/zishan-zaffar-99b423426/
-- Email: zishanzamerz786@gmail.com
-- GitHub: https://github.com/zishanzaffar786
+- **LinkedIn:** [Zishan Zaffar](https://www.linkedin.com/in/zishan-zaffar-99b423426/)
+- **GitHub:** [@zishanzaffar786](https://github.com/zishanzaffar786)
+- **Email:** zishanzamerz786@gmail.com
 
+---
+
+⭐ Thanks for visiting my profile!
